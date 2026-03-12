@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "title": "Ibrahima Saidou Diallo — Junior Web Developer | Dakar",
+    "description": "Junior web developer based in Dakar, specialized in React.js, Python, Django, and WordPress. Available for internships and freelance projects.",
+    "keywords": "web developer Dakar, React.js Senegal, WordPress expert, freelance Africa, Python Django, NeoNote AI, SupdeConnect, Junior Entreprise SUPDECO, developer portfolio",
+    "ogTitle": "Ibrahima Saidou Diallo — Junior Web Developer Dakar",
+    "ogDescription": "I build web applications, e-commerce platforms, and AI-oriented solutions that turn ideas into functional products."
+  },
+  "nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Ibrahima Saidou Diallo",
+    "role": "Junior Web Developer",
+    "description": "I build web applications, e-commerce platforms, and AI-oriented solutions to turn ideas into functional products.",
+    "cta": "View my projects",
+    "contact": "Hire me",
+    "resume": "Download resume"
+  },
+  "about": {
+    "title": "About",
+    "p1": "Computer Engineering student at SUPDECO Dakar, I transform complex ideas into smooth digital solutions.",
+    "p2": "Specialized in full-stack development, I combine technical rigor and artificial intelligence to maximize user impact.",
+    "p3": "My projects such as NeoNote and SupdeConnect aim to improve learning and student engagement in Senegal. Motivated, autonomous, and result-driven, I am available for innovative internships or freelance missions.",
+    "location": "Dakar, Senegal",
+    "status": "Open to internships and freelance missions"
+  },
+  "experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "company": "Junior Entreprise SUPDECO",
+        "role": "IT Lead",
+        "location": "Dakar, Senegal",
+        "period": "2026 — Present",
+        "description": "Designed, developed, and deployed the club's official platform."
+      },
+      {
+        "company": "Freelance",
+        "role": "Web Developer",
+        "location": "Dakar, Senegal",
+        "period": "2026 — Present",
+        "description": "Built a showcase website and a coaching platform for Fabi Njie."
+      },
+      {
+        "company": "SUPDECO Tech Forum",
+        "role": "Web & AI Solutions Developer",
+        "location": "Dakar, Senegal",
+        "period": "2025",
+        "description": "Built NeoNote (AI-powered MCQ), SupdeConnect, and BTPConnect for student and construction workflow digitalization."
+      },
+      {
+        "company": "Freelance",
+        "role": "Web Designer",
+        "location": "Dakar, Senegal",
+        "period": "2025",
+        "description": "Designed showcase websites for Epiphany Business Services and Taaru Archi."
+      },
+      {
+        "company": "Collaborative project",
+        "role": "Junior Developer",
+        "location": "Dakar, Senegal",
+        "period": "2023 — 2024",
+        "description": "Built a student enrollment management system."
+      }
+    ]
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "school": "Groupe SUPDECO Dakar",
+        "degree": "Bachelor's in Computer Engineering",
+        "period": "2024 — 2027 (ongoing)",
+        "details": "Program focused on web development, software architecture, and digital innovation"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "viewProject": "View project",
+    "viewCode": "Source code",
+    "items": [
+      {
+        "name": "Junior Entreprise SUPDECO",
+        "description": "Official club platform designed and deployed in production.",
+        "tech": ["React.js", "Tailwind CSS"],
+        "url": "https://junior-entreprise.supdeco.sn/"
+      },
+      {
+        "name": "TaskFlow",
+        "description": "Smart task management application with a productivity-focused interface.",
+        "tech": ["React.js", "Vercel", "UI/UX"],
+        "url": "https://taches-sage.vercel.app/"
+      },
+      {
+        "name": "Fabi Njie",
+        "description": "Freelance coaching website built to showcase offers and improve lead conversion.",
+        "tech": ["WordPress", "Freelance"],
+        "url": "https://fabinjieofficiel.com/"
+      },
+      {
+        "name": "Taaru Archi",
+        "description": "Architecture showcase website with a clean and professional visual identity.",
+        "tech": ["WordPress", "Web Design"],
+        "url": "https://taarouarchi.com/"
+      },
+      {
+        "name": "Epiphany Business Services",
+        "description": "Business portal focused on service presentation and lead generation.",
+        "tech": ["WordPress", "Showcase website"],
+        "url": "https://epiphanybusinessservices.com/"
+      },
+      {
+        "name": "NeoNote",
+        "description": "AI and education platform in progress, with automatic MCQ generation and performance tracking.",
+        "tech": ["DeepSeek API", "Python", "Database"]
+      }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "categories": {
+      "languages": {
+        "title": "Languages & Frameworks",
+        "items": [
+          "Laravel",
+          "Java",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Python",
+          "Django",
+          "React",
+          "Next.js",
+          "Angular",
+          "Vue.js",
+          "Node.js"
+        ]
+      },
+      "databases": {
+        "title": "Data & Platforms",
+        "items": ["Supabase", "Google Colab", "AI APIs", "Data analysis"]
+      },
+      "architecture": {
+        "title": "Web & Products",
+        "items": [
+          "E-commerce platforms",
+          "Web applications",
+          "UI/UX",
+          "AI integration"
+        ]
+      },
+      "devops": {
+        "title": "Tools & DevOps",
+        "items": ["Git", "GitHub", "Vercel", "Streamlit", "VS Code"]
+      },
+      "security": {
+        "title": "CMS & Integration",
+        "items": ["WordPress", "Freelance delivery", "Content integration"]
+      },
+      "frontend": {
+        "title": "Frontend",
+        "items": [
+          "Responsive design",
+          "Subtle animations",
+          "Premium minimal interfaces"
+        ]
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Have a project in mind? Let's work together.",
+    "email": "Primary email",
+    "academicEmail": "Academic email",
+    "phone": "Phone",
+    "socials": "Socials",
+    "cta": "Send a message"
+  },
+  "footer": {
+    "made": "Designed & built by",
+    "rights": "All rights reserved."
+  }
+}

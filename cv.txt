@@ -1,0 +1,53 @@
+Ibrahima Saidou Diallo
+Developpeur Web Junior
+Dakar, Senegal
+
+Contact
+Email principal: torresdiallo21@gmail.com
+Email academique: diallo.saidou@supdeco.edu.sn
+Telephone: +221 78 487 17 50
+LinkedIn: https://www.linkedin.com/in/ibrahima-saidou-diallo-049302329
+GitHub: https://github.com/ibrahima-diallo-dev
+
+Accroche
+Je developpe des applications web, des plateformes e-commerce et des solutions orientees IA pour transformer des idees en produits fonctionnels.
+
+A propos
+Etudiant en Genie Informatique a SUPDECO Dakar, je transforme des idees complexes en solutions numeriques fluides.
+Specialise en developpement full-stack, je combine rigueur technique et intelligence artificielle pour maximiser l'impact utilisateur.
+Mes projets comme NeoNote et SupdeConnect visent a renforcer l'apprentissage et l'engagement etudiant au Senegal.
+Disponible pour des stages innovants et des missions freelance.
+
+Competences
+- Laravel, Java
+- HTML, CSS, JavaScript
+- Python, Django
+- React, Next.js
+- Angular, Vue.js
+- Node.js
+- WordPress
+- Outils: Git, GitHub, Vercel, Supabase, Streamlit, Google Colab, VS Code
+
+Experiences
+2026 - Present
+- Responsable IT, Junior Entreprise SUPDECO: conception, developpement et deploiement de la plateforme officielle.
+- Developpeur Web Freelance: site vitrine et plateforme de coaching pour Fabi Njie.
+
+2025
+- Developpeur Solutions Web & IA: NeoNote (QCM par IA), SupdeConnect, BTPConnect.
+- Web Designer Freelance: sites vitrines pour Epiphany Business Services et Taaru Archi.
+
+2023 - 2024
+- Developpeur Junior (projet collaboratif): systeme de gestion d'inscription des eleves.
+
+Formation
+2024 - 2027 (en cours)
+- Licence Genie Informatique, Groupe SUPDECO Dakar
+
+Projets
+- Junior Entreprise SUPDECO: https://junior-entreprise.supdeco.sn/
+- TaskFlow: https://taches-sage.vercel.app/
+- Fabi Njie: https://fabinjieofficiel.com/
+- Taaru Archi: https://taarouarchi.com/
+- Epiphany Business Services: https://epiphanybusinessservices.com/
+- NeoNote: plateforme IA et education (en cours)
